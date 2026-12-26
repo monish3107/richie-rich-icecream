@@ -1,0 +1,2342 @@
+{
+  "admins": [
+    {
+      "id": "admin-876deebf-7097-417b-8af3-3faf2f19fe2c",
+      "name": "Monish",
+      "email": "parulekarmonish@gmail.com",
+      "passwordHash": "7be6d4132c34ded197f9a1681754957e:9ba20570b79bb257fc300a672021ffd7b334596ab2f95381c9cda9075b8d1e12c2d1d46e92c167e275b5f69ef5637c2c14de122a175a28e3343a6d2003a84c11",
+      "role": "owner",
+      "createdAt": "2026-12-26T16:59:18.022Z",
+      "updatedAt": "2026-12-26T16:59:18.022Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-tiramisu",
+      "name": "Tiramisu",
+      "slug": "tiramisu",
+      "description": "Creamy · Coffee · Classic — layered dessert tubs, 100% vegetarian.",
+      "image": "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg",
+      "isVisible": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-cold-coco",
+      "name": "Cold Coco",
+      "slug": "cold-coco",
+      "description": "Pure rich real chocolate, chilled to perfection. No artificial colours or preservatives.",
+      "image": "/src/assets/images/cold_coco_studio_1798300627746.jpg",
+      "isVisible": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-strawberry",
+      "name": "Strawberry Chocolate",
+      "slug": "strawberry-chocolate",
+      "description": "Five iconic flavours united by fresh strawberries and silky chocolate.",
+      "image": "/src/assets/images/strawberry_classics_studio_1798300627240.jpg",
+      "isVisible": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-brownies",
+      "name": "Signature Brownie Collection",
+      "slug": "signature-brownies",
+      "description": "Dense fudgy brownies finished with rich chocolate, nuts, cookies, and spreads.",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "isVisible": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-special-falooda",
+      "name": "Special Falooda",
+      "slug": "special-falooda",
+      "description": "Signature layered faloodas crafted with dry fruits, rich flavours, and ice cream.",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "isVisible": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-ice-creams",
+      "name": "Ice Creams",
+      "slug": "ice-creams",
+      "description": "Thanda · Meetha · Yaadgar — classic and dry-fruit scoops in Regular and Large.",
+      "image": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "isVisible": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-falooda",
+      "name": "Falooda",
+      "slug": "falooda",
+      "description": "Chilled traditional and fruity falooda favourites.",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "isVisible": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-shakes",
+      "name": "Special Shakes",
+      "slug": "special-shakes",
+      "description": "Thick dry-fruit shakes blended fresh to order.",
+      "image": "/src/assets/images/cold_coco_studio_1798300627746.jpg",
+      "isVisible": true,
+      "displayOrder": 8,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-rabdi",
+      "name": "Rabdi Items",
+      "slug": "rabdi-items",
+      "description": "Rich, creamy rabdi in Regular and Large servings.",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "isVisible": true,
+      "displayOrder": 9,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-value-bowls",
+      "name": "Value Bowls",
+      "slug": "value-bowls",
+      "description": "Generous layered dessert bowls built for chocolate and brownie lovers.",
+      "image": "/src/assets/images/strawberry_classics_studio_1798300627240.jpg",
+      "isVisible": true,
+      "displayOrder": 10,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "cat-sitafal",
+      "name": "Sitafal Cream",
+      "slug": "sitafal-cream",
+      "description": "Custard apple delight folded with fresh cream and pistachio.",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "isVisible": true,
+      "displayOrder": 11,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-tir-classic",
+      "name": "Classic Tiramisu",
+      "slug": "classic-tiramisu",
+      "description": "Creamy layered coffee tiramisu tub, 100% vegetarian.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/hero_dessert_spread_1798300623135.jpg"
+      ],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 150
+        },
+        {
+          "label": "Large",
+          "price": 220
+        }
+      ],
+      "tags": [
+        "Eggless",
+        "Bestseller"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-classic",
+      "name": "Classic Cold Coco",
+      "slug": "classic-cold-coco",
+      "description": "Pure rich real chocolate served chilled. No artificial colours or preservatives.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 70,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 70
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-straw-choco",
+      "name": "Strawberry Chocolate",
+      "slug": "strawberry-chocolate",
+      "description": "Layered strawberry and silky dark chocolate classic.",
+      "categoryId": "cat-strawberry",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [
+        "Seasonal",
+        "Bestseller"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-classic",
+      "name": "Classic Fudgy Brownie",
+      "slug": "classic-fudgy-brownie",
+      "description": "Dense, fudgy chocolate brownie prepared fresh.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-choco",
+      "name": "Chocolate Bowl",
+      "slug": "chocolate-bowl",
+      "description": "Rich chocolate dessert bowl.",
+      "categoryId": "cat-value-bowls",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sit-cream",
+      "name": "Sitafal Cream",
+      "slug": "sitafal-cream",
+      "description": "Chilled custard apple pulp folded with rich cream.",
+      "categoryId": "cat-sitafal",
+      "images": [
+        "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 120
+        },
+        {
+          "label": "Large",
+          "price": 220
+        }
+      ],
+      "tags": [
+        "Seasonal",
+        "Bestseller"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-chocolate",
+      "name": "Chocolate",
+      "slug": "chocolate",
+      "description": "Classic smooth chocolate scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-rose",
+      "name": "Rose Falooda",
+      "slug": "rose-falooda",
+      "description": "Chilled rose-syrup falooda layered with vermicelli and sabja.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 100
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-kesar-pista",
+      "name": "Kesar Pista Falooda",
+      "slug": "kesar-pista-falooda",
+      "description": "Saffron and pistachio specialty falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 140
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sh-badam",
+      "name": "Badam Shake",
+      "slug": "badam-shake",
+      "description": "Thick chilled almond shake.",
+      "categoryId": "cat-shakes",
+      "images": [],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 100
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-rab-classic",
+      "name": "Rabdi",
+      "slug": "rabdi",
+      "description": "Rich traditional thickened sweet milk dessert.",
+      "categoryId": "cat-rabdi",
+      "images": [],
+      "basePrice": 90,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 90
+        },
+        {
+          "label": "Large",
+          "price": 140
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 1,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-tir-biscoff",
+      "name": "Biscoff Tiramisu",
+      "slug": "biscoff-tiramisu",
+      "description": "Creamy tiramisu layered with caramelized Lotus Biscoff crumb and whole biscuit.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg"
+      ],
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 170
+        },
+        {
+          "label": "Large",
+          "price": 250
+        }
+      ],
+      "tags": [
+        "Featured",
+        "Bestseller"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-chocochips",
+      "name": "Chocochips Cold Coco",
+      "slug": "chocochips-cold-coco",
+      "description": "Thick chilled cocoa topped with crunchy chocolate chips.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 80,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 80
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-straw-cream",
+      "name": "Strawberry Cream",
+      "slug": "strawberry-cream",
+      "description": "Chilled fresh strawberry layered with sweet whipped cream.",
+      "categoryId": "cat-strawberry",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-double",
+      "name": "Double Chocolate Brownie",
+      "slug": "double-chocolate-brownie",
+      "description": "Fudgy brownie finished with rich chocolate drizzle.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-double",
+      "name": "Double Chocolate Bowl",
+      "slug": "double-chocolate-bowl",
+      "description": "Double-layered chocolate dessert bowl.",
+      "categoryId": "cat-value-bowls",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sit-df",
+      "name": "Dry Fruit Cream",
+      "slug": "dry-fruit-cream",
+      "description": "Creamy custard apple delight enriched with dry fruits.",
+      "categoryId": "cat-sitafal",
+      "images": [],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 140
+        },
+        {
+          "label": "Large",
+          "price": 240
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-kesar-pista",
+      "name": "Kesar Pista",
+      "slug": "kesar-pista",
+      "description": "Fragrant saffron and pistachio scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-kesar",
+      "name": "Kesar Falooda",
+      "slug": "kesar-falooda",
+      "description": "Aromatic saffron falooda served chilled.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 100
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-badam-pista",
+      "name": "Badam Pista Falooda",
+      "slug": "badam-pista-falooda",
+      "description": "Rich almond and pistachio falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 140
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sh-kaju",
+      "name": "Kaju Shake",
+      "slug": "kaju-shake",
+      "description": "Smooth cashew-rich shake.",
+      "categoryId": "cat-shakes",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-rab-kesar",
+      "name": "Kesar Rabdi",
+      "slug": "kesar-rabdi",
+      "description": "Classic rabdi infused with saffron strands.",
+      "categoryId": "cat-rabdi",
+      "images": [],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 100
+        },
+        {
+          "label": "Large",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 2,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-tir-oreo",
+      "name": "Oreo Tiramisu",
+      "slug": "oreo-tiramisu",
+      "description": "Velvety cream layers finished with crushed Oreo and whole cookie topping.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/oreo_tiramisu_studio_1798300626753.jpg"
+      ],
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 160
+        },
+        {
+          "label": "Large",
+          "price": 240
+        }
+      ],
+      "tags": [
+        "Featured",
+        "Chef's Pick"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-oreo",
+      "name": "Oreo Cold Coco",
+      "slug": "oreo-cold-coco",
+      "description": "Chilled real chocolate finished with crushed Oreo cookies.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 90,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 90
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-straw-bowl",
+      "name": "Strawberry Bowl",
+      "slug": "strawberry-bowl",
+      "description": "A generous bowl packed with fresh strawberries and cream.",
+      "categoryId": "cat-strawberry",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 140
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-chocochip",
+      "name": "Choco Chip Brownie",
+      "slug": "choco-chip-brownie",
+      "description": "Warm fudgy brownie studded with chocolate chips.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-triple",
+      "name": "Triple Chocolate Bowl",
+      "slug": "triple-chocolate-bowl",
+      "description": "Triple chocolate indulgence in a value bowl.",
+      "categoryId": "cat-value-bowls",
+      "images": [],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 140
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sit-ice",
+      "name": "With Ice Cream",
+      "slug": "with-ice-cream",
+      "description": "Sitafal cream crowned with a chilled scoop of ice cream.",
+      "categoryId": "cat-sitafal",
+      "images": [],
+      "basePrice": 180,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 180
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-badam-pista",
+      "name": "Badam Pista",
+      "slug": "badam-pista",
+      "description": "Creamy scoop with almond and pistachio.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-mango",
+      "name": "Mango Falooda",
+      "slug": "mango-falooda",
+      "description": "Sweet mango-flavoured chilled falooda.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-mix-royal",
+      "name": "Mix Royal Falooda",
+      "slug": "mix-royal-falooda",
+      "description": "Royal layered falooda combination.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sh-kaju-anjeer",
+      "name": "Kaju Anjeer Shake",
+      "slug": "kaju-anjeer-shake",
+      "description": "Rich cashew and fig dry-fruit shake.",
+      "categoryId": "cat-shakes",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-rab-df",
+      "name": "Dry Fruit Rabdi",
+      "slug": "dry-fruit-rabdi",
+      "description": "Creamy rabdi generously garnished with dry fruits.",
+      "categoryId": "cat-rabdi",
+      "images": [],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 100
+        },
+        {
+          "label": "Large",
+          "price": 150
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 3,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-tir-chocolate",
+      "name": "Chocolate Tiramisu",
+      "slug": "chocolate-tiramisu",
+      "description": "Rich chocolate twist on our layered creamy tiramisu.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/oreo_tiramisu_studio_1798300626753.jpg"
+      ],
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 170
+        },
+        {
+          "label": "Large",
+          "price": 250
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-kitkat",
+      "name": "Kitkat Cold Coco",
+      "slug": "kitkat-cold-coco",
+      "description": "Rich cold coco blended with crisp wafer chocolate crunch.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 90,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 90
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-straw-triple",
+      "name": "Triple Chocolate Strawberry",
+      "slug": "triple-chocolate-strawberry",
+      "description": "Strawberry dressed in three layers of indulgent chocolate.",
+      "categoryId": "cat-strawberry",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 140,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 140
+        }
+      ],
+      "tags": [
+        "Seasonal",
+        "New"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-walnut",
+      "name": "Walnut Chocolate Brownie",
+      "slug": "walnut-chocolate-brownie",
+      "description": "Classic dark brownie folded with roasted walnuts.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 160
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-oreo",
+      "name": "Oreo / Cookies n Cream Bowl",
+      "slug": "oreo-cookies-n-cream-bowl",
+      "description": "Creamy bowl packed with Oreo and cookies & cream crunch.",
+      "categoryId": "cat-value-bowls",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-american",
+      "name": "American DryFruits",
+      "slug": "american-dryfruits",
+      "description": "Loaded with mixed dry fruits and jelly bits.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-pineapple",
+      "name": "Pineapple Falooda",
+      "slug": "pineapple-falooda",
+      "description": "Refreshing pineapple falooda.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-mix",
+      "name": "Mix Falooda",
+      "slug": "mix-falooda",
+      "description": "Classic assorted flavour falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sh-kaju-badam",
+      "name": "Kaju Badam Shake",
+      "slug": "kaju-badam-shake",
+      "description": "Blended cashew and almond shake.",
+      "categoryId": "cat-shakes",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-rab-sitafal",
+      "name": "Sitafal Rabdi",
+      "slug": "sitafal-rabdi",
+      "description": "Custard apple rabdi blend.",
+      "categoryId": "cat-rabdi",
+      "images": [],
+      "basePrice": 110,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 110
+        },
+        {
+          "label": "Large",
+          "price": 160
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 4,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-tir-strawberry",
+      "name": "Strawberry Tiramisu",
+      "slug": "strawberry-tiramisu",
+      "description": "Chilled creamy tiramisu layered with fresh strawberry.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 160
+        },
+        {
+          "label": "Large",
+          "price": 240
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-biscoff",
+      "name": "Biscoff Cold Coco",
+      "slug": "biscoff-cold-coco",
+      "description": "Thick chilled cocoa finished with Lotus Biscoff.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 100
+        }
+      ],
+      "tags": [
+        "New"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-oreo",
+      "name": "Oreo Crunch Brownie",
+      "slug": "oreo-crunch-brownie",
+      "description": "Fudgy brownie topped with crisp Oreo crumble.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 160
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-straw-br",
+      "name": "Strawberry Brownie Bowl",
+      "slug": "strawberry-brownie-bowl",
+      "description": "Fudgy chocolate brownie pieces paired with fresh strawberry.",
+      "categoryId": "cat-value-bowls",
+      "images": [
+        "/src/assets/images/strawberry_classics_studio_1798300627240.jpg"
+      ],
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 160
+        }
+      ],
+      "tags": [
+        "Seasonal",
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-rajbhog",
+      "name": "Rajbhog",
+      "slug": "rajbhog",
+      "description": "Royal saffron, dry-fruit, and cardamom flavoured scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-strawberry",
+      "name": "Strawberry Falooda",
+      "slug": "strawberry-falooda",
+      "description": "Chilled strawberry falooda.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-rajbhog",
+      "name": "Rajbhog Falooda",
+      "slug": "rajbhog-falooda",
+      "description": "Royal Rajbhog falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sh-mix-df",
+      "name": "Mix Dry Fruit Shake",
+      "slug": "mix-dry-fruit-shake",
+      "description": "Signature assorted dry-fruit thick shake.",
+      "categoryId": "cat-shakes",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 5,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-tir-blueberry",
+      "name": "Blueberry Tiramisu",
+      "slug": "blueberry-tiramisu",
+      "description": "Creamy layered tiramisu finished with blueberry compote.",
+      "categoryId": "cat-tiramisu",
+      "images": [
+        "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg"
+      ],
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 170
+        },
+        {
+          "label": "Large",
+          "price": 250
+        }
+      ],
+      "tags": [
+        "New"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-dryfruit",
+      "name": "Dryfruit Cold Coco",
+      "slug": "dryfruit-cold-coco",
+      "description": "Real chocolate cold coco generously loaded with assorted dry fruits.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-triple",
+      "name": "Triple Chocolate Brownie",
+      "slug": "triple-chocolate-brownie",
+      "description": "Layered with three decadent chocolate finishes.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 170
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vb-biscoff-br",
+      "name": "Biscoff Brownie Bowl",
+      "slug": "biscoff-brownie-bowl",
+      "description": "Fudgy brownie bowl layered with Lotus Biscoff.",
+      "categoryId": "cat-value-bowls",
+      "images": [],
+      "basePrice": 200,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 200
+        }
+      ],
+      "tags": [
+        "New"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-shahi-gulab",
+      "name": "Shahi Gulab",
+      "slug": "shahi-gulab",
+      "description": "Delicate rose-flavoured traditional ice cream.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-black-currant",
+      "name": "Black Currant Falooda",
+      "slug": "black-currant-falooda",
+      "description": "Bold black currant falooda.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-kaju-anjeer",
+      "name": "Kaju Anjeer Falooda",
+      "slug": "kaju-anjeer-falooda",
+      "description": "Cashew and fig specialty falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 6,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-coco-rr",
+      "name": "R.R Special Cold Coco",
+      "slug": "r-r-special-cold-coco",
+      "description": "Our house signature loaded Cold Coco.",
+      "categoryId": "cat-cold-coco",
+      "images": [
+        "/src/assets/images/cold_coco_studio_1798300627746.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [
+        "Bestseller",
+        "Chef's Pick"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-kitkat",
+      "name": "KitKat Brownie",
+      "slug": "kitkat-brownie",
+      "description": "Chocolate brownie crowned with crisp KitKat pieces.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 180,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 180
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-mawa-malai",
+      "name": "Mawa Malai",
+      "slug": "mawa-malai",
+      "description": "Creamy mawa and malai traditional scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-butterscotch",
+      "name": "Butter Scotch Falooda",
+      "slug": "butter-scotch-falooda",
+      "description": "Creamy butterscotch-flavoured falooda.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-chocolate",
+      "name": "Chocolate Falooda",
+      "slug": "chocolate-falooda",
+      "description": "Indulgent chocolate falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 150
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 7,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-nutella",
+      "name": "Nutella Brownie",
+      "slug": "nutella-brownie",
+      "description": "Rich chocolate brownie generously topped with Nutella.",
+      "categoryId": "cat-brownies",
+      "images": [],
+      "basePrice": 190,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 190
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 8,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-kaju-draksh",
+      "name": "Kaju Draksh",
+      "slug": "kaju-draksh",
+      "description": "Cashew and raisin classic ice cream.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 8,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-orange",
+      "name": "Orange Falooda",
+      "slug": "orange-falooda",
+      "description": "Zesty orange falooda served chilled.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 120
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 8,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-king",
+      "name": "King Falooda",
+      "slug": "king-falooda",
+      "description": "Rich loaded house favourite falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [],
+      "basePrice": 200,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 200
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 8,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-br-biscoff",
+      "name": "Lotus Biscoff Brownie",
+      "slug": "lotus-biscoff-brownie",
+      "description": "Signature fudgy brownie drizzled with Lotus Biscoff spread.",
+      "categoryId": "cat-brownies",
+      "images": [
+        "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg"
+      ],
+      "basePrice": 200,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 200
+        }
+      ],
+      "tags": [
+        "Featured",
+        "Chef's Pick"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 9,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-kaju-anjeer",
+      "name": "Kaju Anjeer",
+      "slug": "kaju-anjeer",
+      "description": "Cashew and fig rich creamy scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 9,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-malai-kulfi",
+      "name": "Malai Kulfi Falooda",
+      "slug": "malai-kulfi-falooda",
+      "description": "Classic falooda topped with malai kulfi.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 9,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-sf-rr",
+      "name": "R.R Special Falooda",
+      "slug": "r-r-special-falooda",
+      "description": "Richie Rich signature grand falooda.",
+      "categoryId": "cat-special-falooda",
+      "images": [
+        "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg"
+      ],
+      "basePrice": 200,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 200
+        }
+      ],
+      "tags": [
+        "Featured",
+        "Chef's Pick"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 9,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-cookies",
+      "name": "Cookies & Cream",
+      "slug": "cookies-cream",
+      "description": "Vanilla cream folded with crushed chocolate cookies.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 10,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-fal-sitafal",
+      "name": "Sitafal Falooda",
+      "slug": "sitafal-falooda",
+      "description": "Custard apple falooda served chilled.",
+      "categoryId": "cat-falooda",
+      "images": [],
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 130
+        }
+      ],
+      "tags": [
+        "Seasonal"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 10,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-black-currant",
+      "name": "Black Currant",
+      "slug": "black-currant",
+      "description": "Tangy-sweet black currant ice cream.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 25,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 25
+        },
+        {
+          "label": "Large",
+          "price": 50
+        }
+      ],
+      "tags": [],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 11,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-mewad-king",
+      "name": "Mewad King",
+      "slug": "mewad-king",
+      "description": "Rich royal specialty scoop.",
+      "categoryId": "cat-ice-creams",
+      "images": [],
+      "basePrice": 60,
+      "variants": [
+        {
+          "label": "Standard",
+          "price": 60
+        }
+      ],
+      "tags": [
+        "Bestseller"
+      ],
+      "isFeatured": false,
+      "isAvailable": true,
+      "displayOrder": 12,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "prod-ic-rr-sundae",
+      "name": "Richie Rich Special Sundae",
+      "slug": "richie-rich-special-sundae",
+      "description": "Signature multi-scoop sundae prepared fresh to order.",
+      "categoryId": "cat-ice-creams",
+      "images": [
+        "/src/assets/images/hero_dessert_spread_1798300623135.jpg"
+      ],
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 120
+        },
+        {
+          "label": "Large",
+          "price": 200
+        }
+      ],
+      "tags": [
+        "Featured",
+        "Chef's Pick"
+      ],
+      "isFeatured": true,
+      "isAvailable": true,
+      "displayOrder": 13,
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-cold-coco-launch",
+      "title": "Cold Coco",
+      "slug": "cold-coco-starting-70",
+      "description": "Indulge in pure chocolate bliss. Made with premium cocoa and finest ingredients — chilled to perfection with no artificial colours or preservatives.",
+      "desktopBanner": "/src/assets/images/cold_coco_clean_1798303355714.jpg",
+      "mobileBanner": "/src/assets/images/cold_coco_clean_1798303355714.jpg",
+      "discountType": "special_price",
+      "discountValue": "Starts @ ₹70",
+      "applicableProducts": [
+        "prod-coco-classic",
+        "prod-coco-rr"
+      ],
+      "applicableCategories": [
+        "cat-cold-coco"
+      ],
+      "terms": "On-the-go refreshment · Perfect for gifting, offices & events · Adding ice cream costs ₹20 extra.",
+      "ctaText": "Explore Cold Coco",
+      "ctaLink": "#menu-cold-coco",
+      "startAt": "2026-01-01T00:00",
+      "endAt": "2027-12-31T23:59",
+      "recurrence": {
+        "enabled": false,
+        "weekdays": []
+      },
+      "priority": 10,
+      "status": "published",
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "offer-strawberry-classics",
+      "title": "Strawberry Classics",
+      "slug": "strawberry-classics",
+      "description": "Five iconic flavours, one strawberry obsession: Strawberry Chocolate (₹120), Strawberry Cream (₹120), Strawberry Bowl (₹140), Triple Chocolate Strawberry (₹140), and Strawberry Brownie Bowl (₹160).",
+      "desktopBanner": "/src/assets/images/strawberry_classics_studio_1798300627240.jpg",
+      "mobileBanner": "/src/assets/images/strawberry_classics_studio_1798300627240.jpg",
+      "discountType": "message",
+      "discountValue": "5 Iconic Flavours",
+      "applicableProducts": [
+        "prod-straw-choco",
+        "prod-straw-cream",
+        "prod-straw-bowl",
+        "prod-straw-triple",
+        "prod-vb-straw-br"
+      ],
+      "applicableCategories": [
+        "cat-strawberry"
+      ],
+      "terms": "All items with ice cream cost ₹20 extra.",
+      "ctaText": "Explore Strawberry Menu",
+      "ctaLink": "#menu-strawberry-chocolate",
+      "startAt": "2026-01-01T00:00",
+      "endAt": "2027-12-31T23:59",
+      "recurrence": {
+        "enabled": false,
+        "weekdays": []
+      },
+      "priority": 8,
+      "status": "published",
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "offer-tiramisu-feature",
+      "title": "Life Is Better With a Tiramisu",
+      "slug": "tiramisu-feature",
+      "description": "Creamy · Coffee · Classic. Handcrafted 100% vegetarian layered Tiramisu tubs available in Classic, Chocolate, Oreo, Strawberry, Biscoff, and Blueberry.",
+      "desktopBanner": "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg",
+      "mobileBanner": "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg",
+      "discountType": "special_price",
+      "discountValue": "From ₹150",
+      "applicableProducts": [
+        "prod-tir-classic",
+        "prod-tir-biscoff",
+        "prod-tir-oreo"
+      ],
+      "applicableCategories": [
+        "cat-tiramisu"
+      ],
+      "terms": "100% Veg · Regular and Large takeaway tubs available.",
+      "ctaText": "Explore Tiramisu",
+      "ctaLink": "#menu-tiramisu",
+      "startAt": "2026-01-01T00:00",
+      "endAt": "2027-12-31T23:59",
+      "recurrence": {
+        "enabled": false,
+        "weekdays": []
+      },
+      "priority": 7,
+      "status": "published",
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "offer-wow-wednesday-draft",
+      "title": "WOW Wednesday",
+      "slug": "wow-wednesday",
+      "description": "Set your weekly Wednesday discount, select applicable categories, and publish to automate every Wednesday in IST.",
+      "desktopBanner": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "mobileBanner": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "discountType": "percentage",
+      "discountValue": "Set discount in Admin",
+      "applicableProducts": [],
+      "applicableCategories": [
+        "cat-ice-creams"
+      ],
+      "terms": "Update discount percentage and terms before publishing.",
+      "ctaText": "Explore Menu",
+      "ctaLink": "#menu",
+      "startAt": "2026-12-26T00:00",
+      "endAt": "2027-12-31T23:59",
+      "recurrence": {
+        "enabled": true,
+        "weekdays": [
+          3
+        ],
+        "windowStartTime": "00:00",
+        "windowEndTime": "23:59"
+      },
+      "priority": 15,
+      "status": "draft",
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-bulk-orders",
+      "title": "One Brand. Endless Indulgence. Party & Bulk Orders Welcome.",
+      "description": "Ideal for offices, celebrations, gifting, and events. Call or WhatsApp +91 97680 45159 to plan your order.",
+      "desktopImage": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "mobileImage": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "ctaText": "WhatsApp for Bulk Orders",
+      "ctaLink": "https://wa.me/919768045159?text=Hi%20Richie%20Rich%2C%20I%20would%20like%20to%20enquire%20about%20a%20party%20or%20bulk%20order.",
+      "startAt": "2026-01-01T00:00",
+      "endAt": "2027-12-31T23:59",
+      "priority": 5,
+      "status": "published",
+      "createdAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-6e7fba62-2c03-4391-93d7-d479563a9c6c",
+      "name": "Monish",
+      "mobile": "7418529635",
+      "email": "varave1320@obcma.com",
+      "birthday": "26/12",
+      "whatsappMarketingConsent": true,
+      "whatsappConsentAt": "2026-12-26T17:23:41.899Z",
+      "emailMarketingConsent": true,
+      "emailConsentAt": "2026-12-26T17:23:41.899Z",
+      "registrationSource": "website",
+      "registeredAt": "2026-12-26T17:23:41.899Z",
+      "updatedAt": "2026-12-26T17:23:41.899Z"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "image": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+      "caption": "Signature spread — Ice Cream scoops, Cold Coco, Royal Falooda, Tiramisu, Sitafal Cream, and fudgy brownies.",
+      "category": "Brand",
+      "displayOrder": 1,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "gal-2",
+      "image": "/src/assets/images/biscoff_tiramisu_studio_1798300624213.jpg",
+      "caption": "Lotus Biscoff Tiramisu — creamy layers topped with caramelized biscuit crumb.",
+      "category": "Desserts",
+      "displayOrder": 2,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "gal-3",
+      "image": "/src/assets/images/oreo_tiramisu_studio_1798300626753.jpg",
+      "caption": "Oreo Tiramisu — rich cream layered with dark chocolate cookie crumble.",
+      "category": "Desserts",
+      "displayOrder": 3,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "gal-4",
+      "image": "/src/assets/images/cold_coco_studio_1798300627746.jpg",
+      "caption": "Pure rich real-chocolate Cold Coco — chilled to perfection, starts at ₹70.",
+      "category": "Desserts",
+      "displayOrder": 4,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "gal-5",
+      "image": "/src/assets/images/strawberry_classics_studio_1798300627240.jpg",
+      "caption": "Strawberry Classics — fresh strawberries with dark ganache, cream, and brownie chunks.",
+      "category": "Desserts",
+      "displayOrder": 5,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    },
+    {
+      "id": "gal-6",
+      "image": "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "caption": "Royal Falooda, Sitafal Cream, and dark chocolate fudgy brownies.",
+      "category": "Desserts",
+      "displayOrder": 6,
+      "isVisible": true,
+      "createdAt": "2026-12-26T06:30:00.000Z"
+    }
+  ],
+  "siteConfig": {
+    "brandName": "Richie Rich",
+    "brandSubtitle": "Artisanal Desserts",
+    "devanagariName": "रिची रिच",
+    "logo": "/assets/aistudio/Gemini_Generated_Image_235b1a194318de1d_c4807de9.png",
+    "heroEyebrow": "Ice Cream & Desserts",
+    "heroSubEyebrow": "Premium Dessert House · Tagore Nagar",
+    "heroHeading": "Indulge in Pure Happiness",
+    "heroDescription": "Premium ice cream scoops, pure real-chocolate Cold Coco, layered Tiramisu, Royal Falooda, Sitafal Cream, and fudgy brownies — prepared fresh to order.",
+    "heroImage": "/src/assets/images/hero_dessert_spread_1798300623135.jpg",
+    "heroPrimaryCta": "Explore Our Menu",
+    "heroSecondaryCta": "Signature Specials",
+    "heroStats": [
+      {
+        "value": "₹25",
+        "label": "Ice cream scoops start"
+      },
+      {
+        "value": "₹70",
+        "label": "Pure real-chocolate Cold Coco"
+      },
+      {
+        "value": "100% Eggless",
+        "label": "Select dessert items"
+      },
+      {
+        "value": "Bulk Orders",
+        "label": "Parties, offices & gifting"
+      }
+    ],
+    "featuredEyebrow": "Thanda · Meetha · Yaadgar",
+    "featuredHeading": "Signature Creations",
+    "featuredLimit": 6,
+    "offersEyebrow": "Featured Campaigns",
+    "offersHeading": "Signature Specials",
+    "offersNote": "All items with ice cream cost ₹20 extra",
+    "liveOfferBarEnabled": true,
+    "liveOfferBarMode": "all_active",
+    "liveOfferBarLabel": "LIVE NOW",
+    "menuEyebrow": "Ice Cream & Desserts",
+    "menuHeading": "Our Menu",
+    "menuNote": "All items with ice cream cost ₹20 extra · 100% Eggless (Select Items)",
+    "defaultMenuCategorySlug": "tiramisu",
+    "menuBestsellerLabel": "Bestsellers Only",
+    "aboutEyebrow": "About Richie Rich",
+    "aboutHeading": "Treat Yourself Today",
+    "aboutDescription": "Every scoop, tub, and chilled bottle at Richie Rich is prepared fresh with rich taste and no compromise. From pure real-chocolate Cold Coco made with no artificial colours or preservatives to 100% vegetarian Tiramisu, seasonal Sitafal Cream, and Strawberry Classics, we craft takeaway desserts built for everyday cravings, gifting, offices, and celebrations.",
+    "aboutHighlights": [
+      "Premium quality & irresistible taste",
+      "Pure rich real chocolate Cold Coco",
+      "No artificial colours or preservatives in Cold Coco",
+      "100% eggless on select items"
+    ],
+    "aboutImage": "/src/assets/images/oreo_tiramisu_studio_1798300626753.jpg",
+    "galleryEyebrow": "Scoop of Happiness",
+    "galleryHeading": "Gallery",
+    "joinEyebrow": "Stay Updated",
+    "joinHeading": "Weekly Offers & New Flavours",
+    "joinDescription": "Sign up below if you would like to hear about upcoming weekly specials, seasonal launches, and festive dessert updates from Richie Rich.",
+    "joinButtonLabel": "Subscribe to Offer Updates",
+    "joinFootnote": "No spam · Explicit opt-in only · Withdraw anytime",
+    "visitEyebrow": "Takeaway Outlet",
+    "visitHeading": "Visit Richie Rich",
+    "visitDescription": "Drop by for freshly scooped ice cream, chilled Cold Coco, layered Tiramisu, and takeaway dessert tubs. We welcome party, office, gifting, and bulk orders.",
+    "visitWhatsappLabel": "WhatsApp Us",
+    "visitDirectionsLabel": "Get Directions",
+    "visitImages": [
+      "/src/assets/images/falooda_sitafal_studio_1798300626011.jpg",
+      "/src/assets/images/oreo_tiramisu_studio_1798300626753.jpg"
+    ],
+    "footerNote": "Premium takeaway ice cream & desserts in Tagore Nagar.",
+    "businessAddress": "G47, Tagore Nagar, Opposite Tagore Nagar Vyayamshala",
+    "phone": "+91 97680 45159",
+    "whatsappNumber": "919768045159",
+    "openingHours": "",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=G47+Tagore+Nagar+Opposite+Tagore+Nagar+Vyayamshala",
+    "instagramHandle": "@richierich.desserts",
+    "instagramUrl": "https://www.instagram.com/richierich.desserts/",
+    "sectionVisibility": {
+      "featured": true,
+      "offers": true,
+      "explore": true,
+      "menu": true,
+      "about": true,
+      "gallery": true,
+      "join": true,
+      "visit": true
+    },
+    "navigationLabels": {
+      "menu": "Our Menu",
+      "offers": "Specials",
+      "explore": "Explore",
+      "gallery": "Gallery",
+      "visit": "Visit Us",
+      "joinCta": "Visit Us"
+    },
+    "planner": {
+      "eyebrow": "Interactive Dessert Studio",
+      "heading": "Craft, Discover & Plan",
+      "builderTabLabel": "Build Your Treat",
+      "moodTabLabel": "Flavour Finder",
+      "partyTabLabel": "Party Planner",
+      "scoopAddonLabel": "Add Ice Cream Scoop",
+      "scoopAddonPrice": 20,
+      "builderDiscountEnabled": false,
+      "builderDiscountType": "percentage",
+      "builderDiscountValue": 0,
+      "builderDiscountLabel": "Special Offer",
+      "partyHeading": "Celebrations Made Sweet",
+      "partyDescription": "Ideal for birthdays, office gatherings, gifting, and events. Based on standard single-unit in-store prices — ask us on WhatsApp for bulk availability.",
+      "partyMinGuests": 10,
+      "partyMaxGuests": 200,
+      "bulkDiscountEnabled": false,
+      "bulkDiscountNote": "Configure your party & bulk order tiers in the Owner Portal.",
+      "bulkDiscountTiers": [
+        {
+          "id": "tier-25",
+          "minGuests": 25,
+          "discountType": "percentage",
+          "discountValue": 5,
+          "label": "Small Gathering"
+        },
+        {
+          "id": "tier-50",
+          "minGuests": 50,
+          "discountType": "percentage",
+          "discountValue": 10,
+          "label": "Party Saver"
+        },
+        {
+          "id": "tier-100",
+          "minGuests": 100,
+          "discountType": "percentage",
+          "discountValue": 15,
+          "label": "Grand Event"
+        }
+      ],
+      "partyOptions": [
+        {
+          "id": "po-ic",
+          "slug": "ice-creams",
+          "label": "Ice Cream Cups (Large)",
+          "unitPrice": 50,
+          "useLiveMenuPrice": true
+        },
+        {
+          "id": "po-coco",
+          "slug": "cold-coco",
+          "label": "Classic Cold Coco",
+          "unitPrice": 70,
+          "useLiveMenuPrice": true
+        },
+        {
+          "id": "po-br",
+          "slug": "signature-brownies",
+          "label": "Classic Fudgy Brownies",
+          "unitPrice": 130,
+          "useLiveMenuPrice": true
+        },
+        {
+          "id": "po-fal",
+          "slug": "special-falooda",
+          "label": "Special Falooda",
+          "unitPrice": 140,
+          "useLiveMenuPrice": true
+        },
+        {
+          "id": "po-tir",
+          "slug": "tiramisu",
+          "label": "Classic Tiramisu Tubs (Regular)",
+          "unitPrice": 150,
+          "useLiveMenuPrice": true
+        }
+      ]
+    },
+    "updatedAt": "2026-12-26T06:30:00.000Z"
+  }
+}

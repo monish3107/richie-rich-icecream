@@ -1,0 +1,6 @@
+{
+  "name": "Richie Rich — Ice Cream & Desserts",
+  "description": "Artisanal ice cream, cold coco, falooda, tiramisu, and handcrafted desserts at Tagore Nagar. Explore the menu, discover weekly offers, and join for exclusive updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

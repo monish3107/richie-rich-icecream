@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-script: "Kaushan Script", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0b0907;
+  --color-softblack: #14100c;
+  --color-surface: #1c1611;
+  --color-gold: #d4aa48;
+  --color-champagne: #f2cf6e;
+  --color-warmyellow: #f4c94c;
+  --color-chocolate: #4d2e1e;
+  --color-cream: #faf3e3;
+  --color-muted: #b6a893;
+}
+
+@layer base {
+  html {
+    background-color: #0b0907;
+    color: #faf3e3;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b0907;
+    color: #faf3e3;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Matches the slanted golden brush script on the Richie Rich flyer & wall board */
+.font-display {
+  font-family: var(--font-script);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fce297 0%, #e1b853 48%, #b9892d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-ribbon-bg {
+  background: linear-gradient(90deg, #e7c15a 0%, #f4d67c 50%, #c99b38 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0907;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #33271c;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4aa48;
+}
