@@ -23,8 +23,8 @@ export function ImagePickerField({ label, value, onChange }: ImagePickerFieldPro
       setError('Please select a PNG, JPG, or WebP image.');
       return;
     }
-    if (file.size > 4 * 1024 * 1024) {
-      setError('Image must be smaller than 4 MB.');
+    if (file.size > 3 * 1024 * 1024) {
+      setError('Image must be smaller than 3 MB.');
       return;
     }
 

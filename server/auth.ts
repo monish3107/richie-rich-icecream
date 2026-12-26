@@ -9,6 +9,9 @@ function getSigningSecret(): Buffer {
   if (envSecret && envSecret.length >= 16) {
     return Buffer.from(envSecret, 'utf8');
   }
+  // Vercel runs several instances, so sign-ins need a key they all share.
+  const shared = process.env.MONGODB_URI?.trim();
+  if (shared) return crypto.createHmac('sha256', shared).update('admin-session').digest();
   return EPHEMERAL_SECRET;
 }
 

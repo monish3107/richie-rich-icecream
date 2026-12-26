@@ -19,7 +19,18 @@ import {
   verifySessionToken,
 } from './server/auth.ts';
 import { evaluateBannerStatus, evaluateOfferStatus, formatIstTimestamp } from './server/scheduler.ts';
-import { loadStore, saveStore, slugify, UPLOADS_DIR } from './server/store.ts';
+import {
+  beginWrite,
+  canSave,
+  loadStore,
+  readUpload,
+  saveStore,
+  saveUpload,
+  slugify,
+  syncStore,
+  UPLOADS_DIR,
+  usesMongo,
+} from './server/store.ts';
 import {
   adminLoginSchema,
   adminSetupSchema,
@@ -40,8 +51,9 @@ dotenv.config();
 const PORT = Number(process.env.PORT || 3000);
 // The built server (dist/server.mjs) must never fall back to the Vite dev server,
 // even when the host does not set NODE_ENV.
+const isVercel = Boolean(process.env.VERCEL);
 const isProduction =
-  process.env.NODE_ENV === 'production' || import.meta.url.endsWith('/dist/server.mjs');
+  isVercel || process.env.NODE_ENV === 'production' || import.meta.url.endsWith('/dist/server.mjs');
 
 const app = express();
 app.disable('x-powered-by');
@@ -55,11 +67,63 @@ app.use((_req, res, next) => {
   next();
 });
 
+// Load the latest data for each API request, and save before answering.
+app.use('/api', async (req, res, next) => {
+  if (req.path.startsWith('/uploads/')) return next();
+  const writes = req.method !== 'GET' && req.method !== 'HEAD' && req.path !== '/admin/logout';
+  if (writes && !canSave() && req.path !== '/admin/login') {
+    res.status(503).json({ error: 'The database is not connected yet, so changes cannot be saved.' });
+    return;
+  }
+  if (!usesMongo()) return next();
+
+  try {
+    if (!writes) {
+      await syncStore();
+      return next();
+    }
+    const write = await beginWrite();
+    res.on('close', write.release);
+    const send = res.json.bind(res);
+    res.json = (body: unknown) => {
+      res.json = send;
+      write
+        .commit()
+        .then(
+          () => send(body),
+          (err: Error) => {
+            console.error(err);
+            res.status(409);
+            send({ error: err.message });
+          }
+        )
+        .finally(write.release);
+      return res;
+    };
+    next();
+  } catch (err) {
+    console.error('Database unavailable:', err);
+    // Visitors can still browse the menu; nothing is written while the database is down.
+    if (req.method === 'GET' && req.path === '/public/site') return next();
+    res.status(503).json({ error: 'Cannot reach the database. Please try again shortly.' });
+  }
+});
+
 // Serve safely uploaded images from data/uploads/
-app.get('/api/uploads/:filename', (req: Request, res: Response) => {
+app.get('/api/uploads/:filename', async (req: Request, res: Response) => {
   const filename = path.basename(req.params.filename);
   if (!/^[a-f0-9-]+\.(png|jpg|jpeg|webp)$/i.test(filename)) {
     res.status(400).json({ error: 'Invalid filename' });
+    return;
+  }
+  if (usesMongo()) {
+    const image = await readUpload(filename).catch(() => null);
+    if (!image) {
+      res.status(404).json({ error: 'File not found' });
+      return;
+    }
+    res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+    res.type(path.extname(filename)).send(image);
     return;
   }
   const resolved = path.resolve(UPLOADS_DIR, filename);
@@ -255,6 +319,14 @@ app.get('/api/admin/session', (req: Request, res: Response) => {
 });
 
 app.post('/api/admin/setup', authLimiter, async (req: Request, res: Response) => {
+  // On a public host the first visitor must not be able to claim the dashboard.
+  if (isVercel) {
+    res.status(403).json({
+      error: 'Add ADMIN_EMAIL and ADMIN_PASSWORD in Vercel environment variables, redeploy, then sign in.',
+    });
+    return;
+  }
+
   const setup = getAdminSetupStatus();
   if (!setup.requiresSetup) {
     res.status(403).json({ error: 'Admin account is already configured.' });
@@ -398,7 +470,7 @@ app.get('/api/admin/overview', (_req: Request, res: Response) => {
 });
 
 // Image upload (base64 JSON payload validated strictly by MIME + magic bytes + size)
-app.post('/api/admin/uploads', (req: Request, res: Response) => {
+app.post('/api/admin/uploads', async (req: Request, res: Response) => {
   const { dataUrl } = req.body as { dataUrl?: unknown };
   if (typeof dataUrl !== 'string') {
     res.status(400).json({ error: 'Image data is required' });
@@ -413,8 +485,8 @@ app.post('/api/admin/uploads', (req: Request, res: Response) => {
 
   const mime = match[1];
   const buffer = Buffer.from(match[2], 'base64');
-  if (buffer.length === 0 || buffer.length > 4 * 1024 * 1024) {
-    res.status(400).json({ error: 'Image must be smaller than 4 MB' });
+  if (buffer.length === 0 || buffer.length > 3 * 1024 * 1024) {
+    res.status(400).json({ error: 'Image must be smaller than 3 MB' });
     return;
   }
 
@@ -442,8 +514,18 @@ app.post('/api/admin/uploads', (req: Request, res: Response) => {
     return;
   }
 
-  fs.mkdirSync(UPLOADS_DIR, { recursive: true });
-  fs.writeFileSync(targetPath, buffer);
+  if (usesMongo()) {
+    try {
+      await saveUpload(filename, buffer);
+    } catch (err) {
+      console.error(err);
+      res.status(503).json({ error: 'Could not save the image. Please try again.' });
+      return;
+    }
+  } else {
+    fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+    fs.writeFileSync(targetPath, buffer);
+  }
   res.status(201).json({ url: `/api/uploads/${filename}` });
 });
 
@@ -996,7 +1078,12 @@ export function injectQuery(url) { return url; }
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start server:', err);
-  process.exit(1);
-});
+export default app;
+
+// On Vercel the app is called per request and the static files are served by Vercel.
+if (!isVercel) {
+  startServer().catch((err) => {
+    console.error('Failed to start server:', err);
+    process.exit(1);
+  });
+}
